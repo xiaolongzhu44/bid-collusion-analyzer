@@ -1,0 +1,1 @@
+"""Bid Collusion Analyzer package."""
