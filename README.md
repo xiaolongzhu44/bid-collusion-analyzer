@@ -1,5 +1,10 @@
 # 围串标风险智能分析系统（Bid Collusion Analyzer）
 
+> **Windows 独立版直接下载（免安装 Python）**：
+> - 直接下载 `.exe`：[围串标风险分析工具.exe (`BidCollusionAnalyzer-v1.0.0-win64.exe`, 27.84 MiB)](https://github.com/xiaolongzhu44/bid-collusion-analyzer/releases/download/v1.0.0/BidCollusionAnalyzer-v1.0.0-win64.exe)
+> - 发布页：[GitHub Releases (v1.0.0)](https://github.com/xiaolongzhu44/bid-collusion-analyzer/releases/tag/v1.0.0)
+> - SHA256：`A3AA456357BB2372A5554652EDE8587A9556DE4C6E80C2AC57080ACAD65D0CC4`
+
 面向招投标审计与采购风控场景的供应商 Excel 报价围串标风险分析工具，支持多格式报价表自动解析、文件元数据取证、价格规律与异常错误识别、桌面可视化分析、Excel/HTML 报告导出及 Windows 独立 `.exe` 打包。
 
 ## 功能特性
